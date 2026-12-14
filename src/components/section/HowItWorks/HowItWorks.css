@@ -1,0 +1,175 @@
+/*SECTION HOW (CiScore, Wallet, Tontine) */
+.how {
+  padding: 120px 0;
+  background: #ffffff;
+}
+
+.how__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* gap: 80px; */
+  gap: 100px;
+
+}
+
+/* CONTENU */
+
+.how__content {
+  flex: 1;
+  max-width: 560px;
+}
+
+.how__content h3 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.how__content h4 {
+  margin-top: 18px;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.how__content p {
+  margin-top: 16px;
+  font-size: 20px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.how__textblock {
+  margin-top: 24px;
+}
+
+.how__cta {
+  margin-top: 32px;
+}
+
+/* LISTE */
+
+.how__list {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.how__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 19px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.how__icon {
+  color: #6d28d9;
+  font-size: 20px;
+  margin-top: 4px;
+}
+
+/* IMAGES */
+
+.how__image_ciscore img,
+.how__image_wallet img,
+.how__image_tontine img {
+  width: 100%;
+  border-radius: 28px;
+  /* background: #ffffff; */
+
+  /* box-shadow: 0 30px 60px rgba(0, 0, 0, 0.08); */
+  transition: transform 0.3s ease;
+}
+
+.how__image_ciscore img {
+  max-width: 420px;
+  /* background: #ffffff; */
+}
+
+.how__image_wallet img {
+  max-width: 620px;
+  /* background: #ffffff; */
+}
+
+.how__image_tontine img {
+  max-width: 720px;
+  /* background: #ffffff; */
+}
+
+.how__image_ciscore img:hover,
+.how__image_wallet img:hover,
+.how__image_tontine img:hover {
+  transform: translateY(-6px);
+}
+
+/* =====================================================
+   RESPONSIVE MOBILE
+===================================================== */
+
+@media (max-width: 900px) {
+
+  .how {
+    padding: 80px 24px;
+
+  }
+
+  .how__wrapper {
+    flex-direction: column;
+    text-align: center;
+    /* gap: 50px; */
+    gap: 60px;
+  }
+
+  .how--reverse .how__wrapper {
+    flex-direction: column;
+  }
+
+  .how__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .how__content h3 {
+    font-size: 30px;
+  }
+
+  .how__content h4 {
+    font-size: 22px;
+  }
+
+  .how__content p {
+    font-size: 20px;
+  }
+
+  .how__list {
+    margin-top: 20px;
+  }
+
+  .how__list li {
+    justify-content: center;
+    text-align: center;
+    font-size: 20px;
+  }
+
+  .how__icon {
+    font-size: 20px;
+  }
+
+  .how__image_ciscore img,
+  .how__image_wallet img,
+  .how__image_tontine img {
+    max-width: 320px;
+  }
+
+  .how__cta {
+    display: flex;
+    justify-content: center;
+  }
+
+}

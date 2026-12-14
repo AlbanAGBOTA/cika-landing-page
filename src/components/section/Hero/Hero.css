@@ -1,0 +1,172 @@
+.hero {
+  padding: 160px 0 120px;
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+  position: relative;
+  overflow: hidden;
+  /* background: #ffffff; */
+
+}
+
+/* BACKGROUND DECORATION */
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: .35;
+}
+
+.hero::before {
+  background: #6d28d9;
+  top: -120px;
+  left: -120px;
+}
+
+.hero::after {
+  background: #2563eb;
+  bottom: -120px;
+  right: -120px;
+}
+
+.hero__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 120px;
+
+}
+
+/* TEXTE */
+.hero__content {
+  flex: 1;
+  max-width: 560px;
+}
+
+.hero__content h2 {
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #111827;
+}
+
+.hero__content p {
+  margin-top: 22px;
+  font-size: 20px;
+  color: #4b5563;
+  line-height: 1.7;
+  max-width: 520px;
+}
+
+.hero__cta {
+  margin-top: 32px;
+}
+
+/* STORES */
+.hero__stores {
+  margin-top: 24px;
+  display: flex;
+  gap: 18px;
+  padding-left: 16px;
+  /* margin-top:26px;
+
+  display:flex;
+  justify-content:center;
+  gap:18px; */
+}
+
+/* .hero__buttons {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+} */
+
+
+/* IMAGE */
+.hero__image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 28px;
+
+}
+
+.hero__image img {
+  /* filter: drop-shadow(0 40px 80px rgba(0,0,0,0.15)); */
+  animation: floatPhone 6s ease-in-out infinite;
+}
+
+/* FLOATING ANIMATION */
+@keyframes floatPhone {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 120px 24px 80px;
+
+  }
+
+  .hero__wrapper {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .hero__content h2 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.15;
+  }
+
+  .hero__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  .hero__stores {
+    justify-content: center;
+    flex-wrap: wrap;
+
+  }
+
+  .hero__buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero__partners {
+    justify-content: center;
+    font-size: 24px;
+  }
+
+  .hero__image {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero__image img {
+    max-width: 280px;
+    margin-bottom: 20px;
+  }
+}

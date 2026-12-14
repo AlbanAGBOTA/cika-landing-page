@@ -1,0 +1,144 @@
+/*SECTION*/
+
+.stats {
+    /* padding: 140px 0; */
+    padding: 120px 0;
+    position: relative;
+    background: #f8fafc;
+    overflow: hidden;
+}
+
+/*BACKGROUND SHAPES*/
+.stats__bg {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: .35;
+    z-index: 0;
+}
+
+.stats__bg1 {
+    background: #6d28d9;
+    top: -150px;
+    left: -150px;
+}
+
+.stats__bg2 {
+    background: #2563eb;
+    bottom: -150px;
+    right: -150px;
+}
+
+/*TITLE */
+.stats__section-title {
+    font-size: 44px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 80px;
+    color: #1e1b4b;
+
+    opacity: 0;
+    transform: translateY(40px);
+    transition: .8s;
+}
+
+.stats__section-title.title-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.stats__section-title::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    margin: 18px auto 0;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #6d28d9, #2563eb);
+}
+
+/*GRID*/
+.stats__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    /* gap: 35px; */
+    gap: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+/*CARDS (GLASS EFFECT) */
+.stats__card {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 22px;
+    padding: 50px 30px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(37, 99, 235, .12);
+    transition: .35s;
+}
+
+.stats__card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 35px 80px rgba(37, 99, 235, .18);
+
+}
+
+/* ICON */
+.stats__icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #6d28d9, #2563eb);
+    color: white;
+    font-size: 26px;
+
+}
+
+/* NUMBERS */
+
+.stats__card h4 {
+    font-size: 44px;
+    font-weight: 700;
+    color: #1e1b4b;
+    margin-bottom: 10px;
+
+}
+
+/* TEXT */
+.stats__card p {
+    font-size: 17px;
+    color: #64748b;
+
+}
+
+/* STARS */
+.stats__stars {
+    margin: 10px 0;
+    color: #6366f1;
+    font-size: 20px;
+
+}
+
+/* ===============================
+          RESPONSIVE
+=============================== */
+
+@media(max-width:900px) {
+
+    .stats {
+        /* padding: 100px 0; */
+        padding: 90px 0;
+    }
+
+    .stats__section-title {
+        font-size: 34px;
+    }
+
+}

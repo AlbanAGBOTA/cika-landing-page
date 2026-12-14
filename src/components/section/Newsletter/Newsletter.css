@@ -1,0 +1,120 @@
+/* =====================================================
+   NEWSLETTER CTA
+===================================================== */
+.newsletter-cta {
+    /* padding: 40px 0 80px; */
+    padding: 80px 0;
+}
+
+.newsletter-cta__wrapper {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.newsletter-cta__button {
+    background: #6d28d9;
+    color: white;
+    padding: 16px 28px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 20px 45px rgba(109, 40, 217, 0.35);
+    transition: all 0.25s ease;
+}
+
+/* .newsletter-cta__button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 25px 55px rgba(109, 40, 217, 0.45);
+} */
+
+/* =====================================================
+   NEWSLETTER MODAL
+===================================================== */
+
+.newsletter__overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.newsletter__modal {
+    width: 90%;
+    max-width: 460px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(25px);
+    padding: 40px 30px;
+    border-radius: 24px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.2);
+    animation: popupFade 0.25s ease;
+    text-align: center;
+}
+
+.newsletter__modal h2 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.newsletter__modal p {
+    margin: 12px 0 28px;
+    color: #555;
+}
+
+.newsletter__form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.newsletter__form input[type="text"],
+.newsletter__form input[type="email"] {
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    font-size: 15px;
+}
+
+.newsletter__checkbox {
+    display: flex;
+    gap: 8px;
+    font-size: 13px;
+    color: #6b7280;
+    text-align: left;
+}
+
+.newsletter__form small {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+@keyframes popupFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 900px) {
+    .newsletter-cta__wrapper {
+        justify-content: center;
+    }
+
+    .stats__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .stats__title {
+        font-size: 30px;
+    }
+}

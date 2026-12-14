@@ -1,0 +1,30 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 12px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+
+/* 🔥 BOUTON PRINCIPAL : Télécharger CIKA */
+.btn.primary {
+    background: #6d28d9;
+    color: #ffffff;
+    font-size: 18px;
+
+}
+
+.btn.primary:hover {
+    background: #5b21b6;
+}
+
+/* 🔥 BOUTONS STORE : noir + blanc */
+.btn.store {
+    background: #000000;
+    color: #ffffff;
+}
